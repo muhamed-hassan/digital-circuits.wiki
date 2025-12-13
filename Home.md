@@ -14,7 +14,7 @@
 
 # Where to go next:
 
-You can start learning [C++](https://github.com/muhamed-hassan/c-plus-plus-dev-foundation).
+You can start learning [Computer organization and architecture](https://github.com/muhamed-hassan/computer-organization-and-architecture).
 
 ***
 ***
