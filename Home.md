@@ -6,7 +6,7 @@
 
 # Suggested references:
 
-TODO
+* [Digital circuits](https://en.wikibooks.org/wiki/Digital_Circuits)
 
 ***
 
