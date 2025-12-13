@@ -6,7 +6,7 @@
 
 # Suggested references:
 
-* [Fundamentals of digital logic.pdf](https://github.com/user-attachments/files/24140867/Fundamentals.of.dgital.logic.pdf)
+* [Fundamentals of digital logic](https://github.com/user-attachments/files/24140867/Fundamentals.of.dgital.logic.pdf)
 
 * [Digital circuits](https://en.wikibooks.org/wiki/Digital_Circuits)
 
