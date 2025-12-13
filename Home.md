@@ -19,4 +19,4 @@ You can start learning [C++](https://github.com/muhamed-hassan/c-plus-plus-dev-f
 ***
 ***
 
-![Logic-Gate-Diagram](https://github.com/user-attachments/assets/22e40d7b-67cd-406a-ad9b-7d5eb85f4fc1)
+![500239274-e6f76f71-84ee-4f07-9d22-347c94cac982](https://github.com/user-attachments/assets/da6d0f3f-39b3-43d8-9338-979e1f492435)
