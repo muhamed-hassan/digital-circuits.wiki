@@ -8,6 +8,8 @@
 
 * [Fundamentals of digital logic](https://github.com/user-attachments/files/24140867/Fundamentals.of.dgital.logic.pdf)
 
+* [Digital design and computer architecture](https://github.com/user-attachments/files/24393028/Digital.design.and.computer.architecture.pdf)
+
 * [Digital circuits](https://en.wikibooks.org/wiki/Digital_Circuits)
 
 ***
